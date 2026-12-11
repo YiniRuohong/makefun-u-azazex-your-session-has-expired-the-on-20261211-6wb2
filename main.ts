@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const ENTRY =
-  "Your session has expired. Please log in again. Your unsaved work has been reclassified as a rumor, effective immediately.";
+  "Your session has expired. Please log in again. Your draft is fine; it just lives with a different family now.";
 
 const outputPath = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
 
